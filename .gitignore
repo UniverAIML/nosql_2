@@ -216,3 +216,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+arxiv-metadata-oai-snapshot.json
+
+# --- Проєкт: NoSQL-2, семантичний пошук за arXiv ---
+.env
+data/
+embeddings/
+.venv-adapter/
+
+# Сирий датасет Kaggle (~4 GB)
+arxiv.zip
+
+# macOS
+.DS_Store
+
+# текст завдання, у репозиторій не треба
+test.md
+test.log

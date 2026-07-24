@@ -1,0 +1,153 @@
+Модель allenai/specter2_base, пулінг cls, індекс arxiv-papers
+BM25 побудований по 10000 документах, у документ входять title, abstract і authors
+
+==============================================================================
+ЗАПИТ (точний термін): BERT fine-tuning
+==============================================================================
+
+BM25 топ-5
+  1. [cs.CL, 2022] KinyaBERT: a Morphology-aware Kinyarwanda Language Model
+      Nzeyimana Antoine, Rubungo Andre Niyongabo
+  2. [cs.IR, 2019] Pentagon at MEDIQA 2019: Multi-task Learning for Filtering and Re-rank
+      Pugaliya Hemant, Saxena Karan, Garg Shefali, Shalini Sheetal, Gupta Pr
+  3. [cs.CL, 2020] DSC IIT-ISM at SemEval-2020 Task 6: Boosting BERT with Dependencies fo
+      Singh Aadarsh, Kumar Priyanshu, Sinha Aman
+  4. [cs.LG, 2023] Federated Foundation Models: Privacy-Preserving and Collaborative Lear
+      Yu Sixing, Muñoz J. Pablo, Jannesari Ali
+  5. [cs.LG, 2024] A Curious Case of Searching for the Correlation between Training Data 
+      Dang Cuong, Le Dung D., Le Thai
+
+Векторний пошук топ-5
+  1. [cs.AI, 2026] Rigidity in LLM Bandits with Implications for Human-AI Dyads
+      Wang Haomiaomiao, Ward Tomás E, Zhang Lili
+  2. [cs.LG, 2016] Learning with Value-Ramp
+      Ameloot Tom J., Bussche Jan Van den
+  3. [cs.AI, 2012] Meta-Learning of Exploration/Exploitation Strategies: The Multi-Armed 
+      Maes Francis, Ernst Damien, Wehenkel Louis
+  4. [cs.LG, 2026] Constraint-Aware Generative Auto-bidding via Pareto-Prioritized Regret
+      Wu Binglin, Zhang Yingyi, Li Xianneng, Deng Ruyue, Yue Chuan, Zhang We
+  5. [cs.LG, 2019] Derivative-Free & Order-Robust Optimisation
+      Gabillon Victor, Tutunov Rasul, Valko Michal, Ammar Haitham Bou
+
+Гібрид RRF топ-5
+  1. 0.01639  [cs.CL, 2022] KinyaBERT: a Morphology-aware Kinyarwanda Language Model
+      Nzeyimana Antoine, Rubungo Andre Niyongabo
+  2. 0.01639  [cs.AI, 2026] Rigidity in LLM Bandits with Implications for Human-AI Dyads
+      Wang Haomiaomiao, Ward Tomás E, Zhang Lili
+  3. 0.01613  [cs.IR, 2019] Pentagon at MEDIQA 2019: Multi-task Learning for Filtering and Re-rank
+      Pugaliya Hemant, Saxena Karan, Garg Shefali, Shalini Sheetal, Gupta Pr
+  4. 0.01613  [cs.LG, 2016] Learning with Value-Ramp
+      Ameloot Tom J., Bussche Jan Van den
+  5. 0.01587  [cs.CL, 2020] DSC IIT-ISM at SemEval-2020 Task 6: Boosting BERT with Dependencies fo
+      Singh Aadarsh, Kumar Priyanshu, Sinha Aman
+
+  у гібридному топ-5 нових статей (не було в топ-5 жодного методу) 0
+  спільних статей у топ-5 BM25 і вектора 0
+
+==============================================================================
+ЗАПИТ (ім'я автора): Yann LeCun convolutional networks
+==============================================================================
+
+BM25 топ-5
+  1. [cs.LG, 2015] Universum Prescription: Regularization using Unlabeled Data
+      Zhang Xiang, LeCun Yann
+  2. [stat.ML, 2015] Stacked What-Where Auto-encoders
+      Zhao Junbo, Mathieu Michael, Goroshin Ross, LeCun Yann
+  3. [cs.LG, 2014] Differentially- and non-differentially-private random decision trees
+      Bojarski Mariusz, Choromanska Anna, Choromanski Krzysztof, LeCun Yann
+  4. [cs.CC, 2009] R\'esolution du "partition problem" par une approche arithm\'etique
+      Dujardin Yann
+  5. [cs.NI, 2009] Multiple time-delays system modeling and control for router management
+      Ariba Yassine, Gouaisbaut Frédéric, Labit Yann
+
+Векторний пошук топ-5
+  1. [cs.LG, 2016] LightNet: A Versatile, Standalone Matlab-based Environment for Deep Le
+      Ye Chengxi, Zhao Chen, Yang Yezhou, Fermuller Cornelia, Aloimonos Yian
+  2. [cs.LG, 2023] Fast Feedforward Networks
+      Belcak Peter, Wattenhofer Roger
+  3. [cs.LG, 2024] Semi-adaptive Synergetic Two-way Pseudoinverse Learning System
+      Liu Binghong, Zhao Ziqi, Li Shupan, Wang Ke
+  4. [cs.CV, 2023] The Power of Linear Combinations: Learning with Random Convolutions
+      Gavrikov Paul, Keuper Janis
+  5. [cs.CV, 2013] Convolutional Neural Networks learn compact local image descriptors
+      Osendorfer Christian, Bayer Justin, van der Smagt Patrick
+
+Гібрид RRF топ-5
+  1. 0.03128  [stat.ML, 2015] Stacked What-Where Auto-encoders
+      Zhao Junbo, Mathieu Michael, Goroshin Ross, LeCun Yann
+  2. 0.02967  [cs.CV, 2013] Convolutional Neural Networks learn compact local image descriptors
+      Osendorfer Christian, Bayer Justin, van der Smagt Patrick
+  3. 0.01639  [cs.LG, 2015] Universum Prescription: Regularization using Unlabeled Data
+      Zhang Xiang, LeCun Yann
+  4. 0.01639  [cs.LG, 2016] LightNet: A Versatile, Standalone Matlab-based Environment for Deep Le
+      Ye Chengxi, Zhao Chen, Yang Yezhou, Fermuller Cornelia, Aloimonos Yian
+  5. 0.01613  [cs.LG, 2023] Fast Feedforward Networks
+      Belcak Peter, Wattenhofer Roger
+
+  у гібридному топ-5 нових статей (не було в топ-5 жодного методу) 0
+  спільних статей у топ-5 BM25 і вектора 0
+
+==============================================================================
+ЗАПИТ (перефразування): making computers understand human emotions from text
+==============================================================================
+
+BM25 топ-5
+  1. [cs.CL, 2012] Beyond Sentiment: The Manifold of Human Emotions
+      Kim Seungyeon, Li Fuxin, Lebanon Guy, Essa Irfan
+  2. [stat.ML, 2018] Multimodal Sentiment Analysis To Explore the Structure of Emotions
+      Hu Anthony, Flaxman Seth
+  3. [cs.AI, 2022] Quantification of emotions in decision making
+      Yukalov V. I.
+  4. [cs.MM, 2009] How Do Interactive Virtual Operas Shift Relationships between Music, T
+      Bonardi Alain, Rousseaux Francis
+  5. [cs.HC, 2025] A conversational gesture synthesis system based on emotions and semant
+      Hoang-Minh Thanh
+
+Векторний пошук топ-5
+  1. [cs.CL, 2022] Frustratingly Easy Sentiment Analysis of Text Streams: Generating High
+      Teodorescu Daniela, Mohammad Saif M.
+  2. [stat.ML, 2018] Multimodal Sentiment Analysis To Explore the Structure of Emotions
+      Hu Anthony, Flaxman Seth
+  3. [cs.CL, 2012] Beyond Sentiment: The Manifold of Human Emotions
+      Kim Seungyeon, Li Fuxin, Lebanon Guy, Essa Irfan
+  4. [cs.CL, 2019] Natural Language Processing, Sentiment Analysis and Clinical Analytics
+      Rajput Adil
+  5. [cs.AI, 2008] Identification of parameters underlying emotions and a classification 
+      Kumar N. Arvind
+
+Гібрид RRF топ-5
+  1. 0.03227  [cs.CL, 2012] Beyond Sentiment: The Manifold of Human Emotions
+      Kim Seungyeon, Li Fuxin, Lebanon Guy, Essa Irfan
+  2. 0.03226  [stat.ML, 2018] Multimodal Sentiment Analysis To Explore the Structure of Emotions
+      Hu Anthony, Flaxman Seth
+  3. 0.03054  [cs.AI, 2008] Identification of parameters underlying emotions and a classification 
+      Kumar N. Arvind
+  4. 0.01639  [cs.CL, 2022] Frustratingly Easy Sentiment Analysis of Text Streams: Generating High
+      Teodorescu Daniela, Mohammad Saif M.
+  5. 0.01587  [cs.AI, 2022] Quantification of emotions in decision making
+      Yukalov V. I.
+
+  у гібридному топ-5 нових статей (не було в топ-5 жодного методу) 0
+  спільних статей у топ-5 BM25 і вектора 2
+
+==============================================================================
+ЯК k В RRF ВПЛИВАЄ НА ВИДАЧУ
+==============================================================================
+
+запит (точний термін): BERT fine-tuning
+   статей, що є в обох списках топ-10: 0
+   k = 60  ->  KinyaBERT: a Morphology-awar | Rigidity in LLM Bandits with | Pentagon at MEDIQA 2019: Mul | Learning with Value-Ramp | DSC IIT-ISM at SemEval-2020 
+   k = 10  ->  KinyaBERT: a Morphology-awar | Rigidity in LLM Bandits with | Pentagon at MEDIQA 2019: Mul | Learning with Value-Ramp | DSC IIT-ISM at SemEval-2020 
+   k =  1  ->  KinyaBERT: a Morphology-awar | Rigidity in LLM Bandits with | Pentagon at MEDIQA 2019: Mul | Learning with Value-Ramp | DSC IIT-ISM at SemEval-2020 
+
+запит (ім'я автора): Yann LeCun convolutional networks
+   статей, що є в обох списках топ-10: 2
+   k = 60  ->  Stacked What-Where Auto-enco | Convolutional Neural Network | Universum Prescription: Regu | LightNet: A Versatile, Stand | Fast Feedforward Networks
+   k = 10  ->  Stacked What-Where Auto-enco | Convolutional Neural Network | Universum Prescription: Regu | LightNet: A Versatile, Stand | Fast Feedforward Networks
+   k =  1  ->  Universum Prescription: Regu | LightNet: A Versatile, Stand | Stacked What-Where Auto-enco | Fast Feedforward Networks | Convolutional Neural Network
+
+запит (перефразування): making computers understand human emotions from text
+   статей, що є в обох списках топ-10: 3
+   k = 60  ->  Beyond Sentiment: The Manifo | Multimodal Sentiment Analysi | Identification of parameters | Frustratingly Easy Sentiment | Quantification of emotions i
+   k = 10  ->  Beyond Sentiment: The Manifo | Multimodal Sentiment Analysi | Identification of parameters | Frustratingly Easy Sentiment | Quantification of emotions i
+   k =  1  ->  Beyond Sentiment: The Manifo | Multimodal Sentiment Analysi | Frustratingly Easy Sentiment | Identification of parameters | Quantification of emotions i

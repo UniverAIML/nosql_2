@@ -1,0 +1,12 @@
+Модель allenai/specter2_base, пулінг cls
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (521 > 512). Running this sequence through the model will result in indexing errors
+Пристрій mps:0, max_seq_length 512
+Токенів на запис, медіана 215, максимум 788
+Записів довших за 512 токенів (обрізаються) 28 (0.3%)
+
+Оброблено текстів 10000
+Розмірність ембеддингів 768
+Норма першого ембеддинга 1.000000
+Тип даних float32, розмір у пам'яті 29.3 MB
+
+Збережено вектори в embeddings/embeddings.npy, id статей в embeddings/ids.npy

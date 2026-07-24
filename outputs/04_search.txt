@@ -1,0 +1,115 @@
+Модель allenai/specter2_base, пулінг cls, індекс arxiv-papers
+
+==============================================================================
+1. СЕМАНТИЧНИЙ ПОШУК БЕЗ ФІЛЬТРІВ
+запит: teaching machines to recognize objects in pictures
+==============================================================================
+
+1. [0.9181] Pattern Recognition Theory of Mind
+   cs.AI, 2009, de Paiva Gilberto
+   I propose that pattern recognition, memorization and processing are key concepts that can be a principle set for the theoretical modeling of the mind function. Most of the questions about the mind fun...
+
+2. [0.9096] Bridging between Computer and Robot Vision through Data Augmentation: a Case Study on Object Recognition
+   cs.CV, 2017, D'Innocente Antonio, Carlucci Fabio Maria, Colosi Mirco, Cap
+   Despite the impressive progress brought by deep network in visual object recognition, robot vision is still far from being a solved problem. The most successful convolutional architectures are develop...
+
+3. [0.9090] Use neural networks to recognize students' handwritten letters and incorrect symbols
+   cs.CV, 2023, Zhu JiaJun, Yang Zichuan, Hong Binjie, Song Jiacheng, Wang J
+   Correcting students' multiple-choice answers is a repetitive and mechanical task that can be considered an image multi-classification task. Assuming possible options are 'abcd' and the correct option ...
+
+4. [0.9077] GENOME: GenerativE Neuro-symbOlic visual reasoning by growing and reusing ModulEs
+   cs.CV, 2023, Chen Zhenfang, Sun Rui, Liu Wenjun, Hong Yining, Gan Chuang
+   Recent works have shown that Large Language Models (LLMs) could empower traditional neuro-symbolic models via programming capabilities to translate language into module descriptions, thus achieving st...
+
+5. [0.9071] Concepts Learned Visually by Infants Can Contribute to Visual Learning and Understanding in AI Models
+   cs.AI, 2025, Treger Shify, Ullman Shimon
+   Early in development, infants learn to extract surprisingly complex aspects of visual scenes. This early learning comes together with an initial understanding of the extracted concepts, such as their ...
+
+==============================================================================
+2. ПОШУК З ФІЛЬТРАМИ
+==============================================================================
+
+Приклад A. запит 'reinforcement learning', фільтр {'year': {'$gte': 2021}, 'category': {'$eq': 'cs.LG'}}
+
+1. [0.9522] Information-Bottleneck-Based Behavior Representation Learning for Multi-agent Reinforcement learning
+   cs.LG, 2021, Jin Yue, Wei Shuangqing, Yuan Jian, Zhang Xudong
+   In multi-agent deep reinforcement learning, extracting sufficient and compact information of other agents is critical to attain efficient convergence and scalability of an algorithm. In canonical fram...
+
+2. [0.9510] Some Supervision Required: Incorporating Oracle Policies in Reinforcement Learning via Epistemic Uncertainty Metrics
+   cs.LG, 2022, Tai Jun Jet, Terry Jordan K., Innocente Mauro S., Brusey Jam
+   An inherent problem of reinforcement learning is performing exploration of an environment through random actions, of which a large portion can be unproductive. Instead, exploration can be improved by ...
+
+3. [0.9509] Group-Agent Reinforcement Learning with Heterogeneous Agents
+   cs.LG, 2025, Wu Kaiyue, Zeng Xiao-Jun, Mu Tingting
+   Group-agent reinforcement learning (GARL) is a newly arising learning scenario, where multiple reinforcement learning agents study together in a group, sharing knowledge in an asynchronous fashion. Th...
+
+4. [0.9500] Combining Evolution and Deep Reinforcement Learning for Policy Search: a Survey
+   cs.LG, 2022, Sigaud Olivier
+   Deep neuroevolution and deep Reinforcement Learning have received a lot of attention in the last years. Some works have compared them, highlighting theirs pros and cons, but an emerging trend consists...
+
+5. [0.9496] Budgeting Counterfactual for Offline RL
+   cs.LG, 2023, Liu Yao, Chaudhari Pratik, Fakoor Rasool
+   The main challenge of offline reinforcement learning, where data is limited, arises from a sequence of counterfactual reasoning dilemmas within the realm of potential actions: What if we were to choos...
+
+
+Приклад B. запит 'reinforcement learning', фільтр {'year': {'$lt': 2015}}, категорія будь-яка
+
+1. [0.9485] A Monte Carlo AIXI Approximation
+   cs.AI, 2009, Veness Joel, Ng Kee Siong, Hutter Marcus, Uther William, Sil
+   This paper introduces a principled approach for the design of a scalable general reinforcement learning agent. Our approach is based on a direct approximation of AIXI, a Bayesian optimality notion for...
+
+2. [0.9475] Exploring compact reinforcement-learning representations with linear regression
+   cs.LG, 2012, Walsh Thomas J., Szita Istvan, Diuk Carlos, Littman Michael 
+   This paper presents a new algorithm for online linear regression whose efficiency guarantees satisfy the requirements of the KWIK (Knows What It Knows) framework. The algorithm improves on the complex...
+
+3. [0.9466] Reinforcement Learning for Adaptive Routing
+   cs.LG, 2007, Peshkin Leonid, Savova Virginia
+   Reinforcement learning means learning a policy--a mapping of observations into actions--based on feedback from the environment. The learning can be viewed as browsing a set of policies while evaluatin...
+
+4. [0.9437] Multi-objective Reinforcement Learning with Continuous Pareto Frontier Approximation Supplementary Material
+   cs.AI, 2014, Pirotta Matteo, Parisi Simone, Restelli Marcello
+   This document contains supplementary material for the paper "Multi-objective Reinforcement Learning with Continuous Pareto Frontier Approximation", published at the Twenty-Ninth AAAI Conference on Art...
+
+5. [0.9393] Extreme State Aggregation Beyond MDPs
+   cs.AI, 2014, Hutter Marcus
+   We consider a Reinforcement Learning setup where an agent interacts with an environment in observation-reward-action cycles without any (esp.\ MDP) assumptions on the environment. State aggregation an...
+
+
+Що змінилось
+   A, роки [2021, 2022, 2025, 2022, 2023], всі cs.LG
+   B, роки [2009, 2012, 2007, 2014, 2014], категорії ['cs.AI', 'cs.LG']
+   спільних статей у двох видачах 0
+
+==============================================================================
+3. COSINE vs DOT PRODUCT vs L2 НА ЛОКАЛЬНИХ ЕМБЕДДИНГАХ
+запит: teaching machines to recognize objects in pictures
+==============================================================================
+
+cosine similarity (більше краще)
+   1. 0.9181  [cs.AI, 2009] Pattern Recognition Theory of Mind
+   2. 0.9096  [cs.CV, 2017] Bridging between Computer and Robot Vision through Data Augmentat
+   3. 0.9090  [cs.CV, 2023] Use neural networks to recognize students' handwritten letters an
+   4. 0.9077  [cs.CV, 2023] GENOME: GenerativE Neuro-symbOlic visual reasoning by growing and
+   5. 0.9071  [cs.AI, 2025] Concepts Learned Visually by Infants Can Contribute to Visual Lea
+
+dot product (більше краще)
+   1. 0.9181  [cs.AI, 2009] Pattern Recognition Theory of Mind
+   2. 0.9096  [cs.CV, 2017] Bridging between Computer and Robot Vision through Data Augmentat
+   3. 0.9090  [cs.CV, 2023] Use neural networks to recognize students' handwritten letters an
+   4. 0.9077  [cs.CV, 2023] GENOME: GenerativE Neuro-symbOlic visual reasoning by growing and
+   5. 0.9071  [cs.AI, 2025] Concepts Learned Visually by Infants Can Contribute to Visual Lea
+
+L2 distance (менше краще)
+   1. 0.4047  [cs.AI, 2009] Pattern Recognition Theory of Mind
+   2. 0.4252  [cs.CV, 2017] Bridging between Computer and Robot Vision through Data Augmentat
+   3. 0.4267  [cs.CV, 2023] Use neural networks to recognize students' handwritten letters an
+   4. 0.4297  [cs.CV, 2023] GENOME: GenerativE Neuro-symbOlic visual reasoning by growing and
+   5. 0.4310  [cs.AI, 2025] Concepts Learned Visually by Infants Can Contribute to Visual Lea
+
+Перетин топ-5
+   cosine vs dot  5 з 5
+   cosine vs L2   5 з 5
+   порядок cosine == dot  True
+   порядок cosine == L2   True
+
+Максимальне відхилення норми вектора від 1  1.79e-07

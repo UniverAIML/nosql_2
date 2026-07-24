@@ -1,0 +1,97 @@
+Модель allenai/specter2_base, пулінг cls
+Взяв 30 найдовших статей, від 301 до 348 слів в анотації
+
+fixed
+   чанків 212, слів у чанку від 21 до 60, в середньому 56.9
+   чанків що обриваються посеред речення 177 (83%)
+
+semantic
+   чанків 208, слів у чанку від 14 до 90, в середньому 44.9
+   чанків що обриваються посеред речення 1 (0%)
+
+Вплив overlap на кількість чанків при розмірі 60 слів
+   overlap  0 слів  ->   180 чанків, перекриття вікна 0%
+   overlap 10 слів  ->   191 чанків, перекриття вікна 17%
+   overlap 15 слів  ->   212 чанків, перекриття вікна 25%
+   overlap 20 слів  ->   241 чанків, перекриття вікна 33%
+   overlap 30 слів  ->   302 чанків, перекриття вікна 50%
+   overlap 45 слів  ->   549 чанків, перекриття вікна 75%
+
+Створюю індекс arxiv-chunks-fixed
+   у arxiv-chunks-fixed тепер 212 векторів
+Створюю індекс arxiv-chunks-semantic
+   у arxiv-chunks-semantic тепер 208 векторів
+
+==============================================================================
+запит: bloom filter for approximate membership queries
+==============================================================================
+
+--- arxiv-chunks-fixed ---
+1. [0.9443] чанк #4 з 'Succinct Data Structures for Retrieval and Approximate '
+   we point out a close connection between retrieval structures and hash tables where keys are stored in an array and some kind of probing scheme is used. Further, we propos...
+2. [0.9370] чанк #1 з 'An Optimal Bloom Filter Replacement Based on Matrix Sol'
+   value which is a string of k bits. Our suggested method requires nk + o(n) bits space to store the dictionary, and O(n) time to produce the data structure, and allows ans...
+3. [0.9281] чанк #6 з 'An Optimal Bloom Filter Replacement Based on Matrix Sol'
+   bits, O(1) query time, O(n) preprocessing time, and only pairwise independent hash function. Even the most advanced previously known Bloom Filter would require nk+O(n) sp...
+4. [0.9269] чанк #5 з 'Succinct Data Structures for Retrieval and Approximate '
+   a problem traditionally addressed using Bloom filters. Again, we show how to eliminate the space overhead present in previously known methods, and get arbitrarily close t...
+5. [0.9226] чанк #0 з 'An Optimal Bloom Filter Replacement Based on Matrix Sol'
+   We suggest a method for holding a dictionary data structure, which maps keys to values, in the spirit of Bloom Filters. The space requirements of the dictionary we sugges...
+
+--- arxiv-chunks-semantic ---
+1. [0.9635] чанк #4 з 'Succinct Data Structures for Retrieval and Approximate '
+   Further, we propose a general reduction that transfers the results on retrieval into analogous results on approximate membership, a problem traditionally addressed using ...
+2. [0.9344] чанк #1 з 'An Optimal Bloom Filter Replacement Based on Matrix Sol'
+   Our suggested method requires nk + o(n) bits space to store the dictionary, and O(n) time to produce the data structure, and allows answering a membership query in O(1) m...
+3. [0.9311] чанк #6 з 'An Optimal Bloom Filter Replacement Based on Matrix Sol'
+   Even the most advanced previously known Bloom Filter would require nk+O(n) space, and a uniform hash functions, so our method is significantly less space consuming especi...
+4. [0.9230] чанк #0 з 'An Optimal Bloom Filter Replacement Based on Matrix Sol'
+   We suggest a method for holding a dictionary data structure, which maps keys to values, in the spirit of Bloom Filters. The space requirements of the dictionary we sugges...
+5. [0.9194] чанк #0 з 'Succinct Data Structures for Retrieval and Approximate '
+   The retrieval problem is the problem of associating data with keys in a set. Formally, the data structure must store a function f: U ->{0,1}^r that has specified values o...
+
+==============================================================================
+запит: reinforcement learning with recursive least squares
+==============================================================================
+
+--- arxiv-chunks-fixed ---
+1. [0.9692] чанк #0 з 'Efficient Reinforcement Learning Using Recursive Least-'
+   The recursive least-squares (RLS) algorithm is one of the most well-known algorithms used in adaptive filtering, system identification and adaptive control. Its popularit...
+2. [0.9399] чанк #1 з 'Efficient Reinforcement Learning Using Recursive Least-'
+   used to solve reinforcement learning problems, where two new reinforcement learning algorithms using linear value function approximators are proposed and analyzed. The tw...
+3. [0.9325] чанк #3 з 'Efficient Reinforcement Learning Using Recursive Least-'
+   in computation and is more suitable for online learning. The effectiveness of RLS-TD(lambda) is analyzed and verified by learning prediction experiments of Markov chains ...
+4. [0.9245] чанк #2 з 'Efficient Reinforcement Learning Using Recursive Least-'
+   to general lambda within interval [0,1], so it is a multi-step temporal-difference (TD) learning algorithm using RLS methods. The convergence with probability one and the...
+5. [0.9234] чанк #6 з 'Efficient Reinforcement Learning Using Recursive Least-'
+   method using LS-TD(lambda). Furthermore, it is demonstrated in the experiments that different initial values of the variance matrix in RLS-TD(lambda) are required to get ...
+
+--- arxiv-chunks-semantic ---
+
+==============================================================================
+запит: approximation algorithm with provable guarantees for an NP-hard problem
+==============================================================================
+
+--- arxiv-chunks-fixed ---
+1. [0.9320] чанк #0 з 'On Problems as Hard as CNFSAT'
+   The field of exact exponential time algorithms for NP-hard problems has thrived over the last decade. While exhaustive search remains asymptotically the fastest known alg...
+2. [0.9191] чанк #3 з 'Designing FPT algorithms for cut problems using randomi'
+   bounded by O(\sqrt{\log n}) to optimality, which improves over the trivial O(1) upper bound. - We prove that the Steiner Cut problem can be solved in 2^{O(k^2\log k)}n^4\...
+3. [0.9178] чанк #2 з 'Separate, Measure and Conquer: Faster Algorithms for Ma'
+   results in an algorithm running in time r^((9/50)m) for general instances; the previous best was r^((19/100)m). We show that the analysis of the earlier algorithm was tig...
+4. [0.9174] чанк #1 з 'iBGP and Constrained Connectivity'
+   (where we measure the size of an overlay by either the number of edges or the maximum degree) we prove that it is NP-hard to approximate to a factor better than $\Omega(\...
+5. [0.9161] чанк #1 з 'Hard constraint satisfaction problems have hard gaps at'
+   Cut) and is consequently NP-hard. Thus, it is natural to study how restrictions on the allowed constraint types (or constraint languages) affect the complexity and approx...
+
+--- arxiv-chunks-semantic ---
+1. [0.9348] чанк #2 з 'Distributed Maximal Matching and Maximal Independent Se'
+   Any deterministic algorithm for solving the problem requires $\Omega(\min\{\Delta r, \log_{\Delta r} n\})$ rounds, and any randomized one requires $\Omega(\min\{\Delta r,...
+2. [0.9275] чанк #0 з 'On Problems as Hard as CNFSAT'
+   The field of exact exponential time algorithms for NP-hard problems has thrived over the last decade. While exhaustive search remains asymptotically the fastest known alg...
+3. [0.9178] чанк #5 з 'iBGP and Constrained Connectivity'
+   We also believe that Constrained Connectivity is an interesting problem in its own right, so provide stronger hardness results ($2^{\log^{1-\epsilon} n}$-hardness of appr...
+4. [0.9163] чанк #4 з 'Worst case efficient single and multiple string matchin'
+   In this paper we present several different results for both problems which come close to that best possible query time....
+5. [0.9137] чанк #2 з 'Separate, Measure and Conquer: Faster Algorithms for Ma'
+   We show that the analysis of the earlier algorithm was tight: our improvement is in the algorithm, not just the analysis. The new algorithm, like the old, extends to Poly...
